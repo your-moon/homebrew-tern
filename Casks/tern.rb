@@ -1,6 +1,6 @@
 cask "tern" do
-  version "0.1.4"
-  sha256 "f0fc781e29a216ca1254a23ee53f5a2b2e32075a6f60c1d08cb1fc4b2bba98bf"
+  version "0.3.0"
+  sha256 "0a6ae0036b0c5b3ede9b4144c2f09be98040e55cda8b24a30bead33898bb25eb"
 
   url "https://github.com/your-moon/tern/releases/download/v#{version}/tern-#{version}-macos-arm64.zip"
   name "tern"
